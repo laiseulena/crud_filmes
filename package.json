@@ -1,0 +1,26 @@
+{
+  "name": "crud_filme",
+  "version": "1.0.0",
+  "description": "CRUD de filme, avaliação Algoritmos 2",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/laiseulena/crud_curso.git"
+  },
+  "keywords": [],
+  "author": "Laís Helena",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/laiseulena/crud_curso/issues"
+  },
+  "homepage": "https://github.com/laiseulena/crud_curso#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^6.0.1"
+  }
+}
